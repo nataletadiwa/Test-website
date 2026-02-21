@@ -1,0 +1,29 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #faf9f6;
+}
+
+.site-footer {
+  margin-top: auto;
+  background: #1a365d;
+  color: rgba(255, 255, 255, 0.9);
+  padding: 1.5rem 2rem;
+  font-size: 0.9rem;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-inner p {
+  margin: 0.25rem 0;
+}
+
+.footer-note {
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
